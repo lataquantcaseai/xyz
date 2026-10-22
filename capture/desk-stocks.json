@@ -1,0 +1,50 @@
+{
+  "INFY": {
+    "tickerBox": {
+      "x": 1182.359375,
+      "y": 502.21875,
+      "width": 59.4375,
+      "height": 23.125
+    },
+    "btnBox": {
+      "x": 1702.328125,
+      "y": 816.1875,
+      "width": 116.671875,
+      "height": 21
+    },
+    "heldBy": "INFY · held by Varun, Anita, Priya, Rahul",
+    "opened": "https://quantcase.ai/dashboard"
+  },
+  "HDFCBANK": {
+    "tickerBox": {
+      "x": 1410.359375,
+      "y": 504.5625,
+      "width": 94.71875,
+      "height": 23.125
+    },
+    "btnBox": {
+      "x": 1660.765625,
+      "y": 816.1875,
+      "width": 158.234375,
+      "height": 21
+    },
+    "heldBy": "HDFCBANK · held by Varun, Rahul",
+    "opened": "https://quantcase.ai/dashboard"
+  },
+  "RELIANCE": {
+    "tickerBox": {
+      "x": 1637.359375,
+      "y": 504.5625,
+      "width": 104.171875,
+      "height": 23.125
+    },
+    "btnBox": {
+      "x": 1667.46875,
+      "y": 816.1875,
+      "width": 151.53125,
+      "height": 21
+    },
+    "heldBy": "RELIANCE · held by Varun, Rahul",
+    "opened": "https://quantcase.ai/dashboard"
+  }
+}
