@@ -19,7 +19,7 @@ const ANSWER = STREAM.at + clipFrames(STREAM); // finished answer (still)
 export const C06With: React.FC<SceneProps> = ({cues, dur}) => {
   const f = useSceneFrame();
   const cue = cueOf(cues);
-  const verdictAt = Math.max(cue('c06c', 285), ANSWER) + 8;
+  const verdictAt = Math.max(cue('c06c', 290), ANSWER) + 8;
   const toSources = cue('c06d', 505);
   const layers: Layer[] = [
     {src: stills.wo0, opacity: f < REWIND ? 1 : 0},

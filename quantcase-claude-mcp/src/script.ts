@@ -8,7 +8,7 @@ export type SceneId = 'c00' | 'c01' | 'c02' | 'c03' | 'c04' | 'c06' | 'c07' | 'c
 
 // Scene lengths (frames). Sum = film length; each scene but the last absorbs the 15-frame overlap.
 export const SCENES: Record<SceneId, number> = {
-  c00: 160, c01: 185, c02: 330, c03: 280, c04: 290, c06: 605, c07: 490, c08: 350, c09: 240,
+  c00: 165, c01: 185, c02: 335, c03: 280, c04: 290, c06: 610, c07: 490, c08: 480, c09: 240,
 };
 
 export type VoLine = {
@@ -22,34 +22,35 @@ export type VoLine = {
 
 // Every claim below matches the real captures of 23 Oct 2026 (see src/data.ts).
 export const LINES: VoLine[] = [
-  {id: 'c00a', scene: 'c00', at: 20, text: 'Quantcase on Claude. Research, right where you work.', tts: 'Quant case on Claude. Research, right where you work.', hideCaption: true},
+  {id: 'c00a', scene: 'c00', at: 20, text: 'Quantcase on Claude. Research, right where you work.', hideCaption: true},
 
   {id: 'c01a', scene: 'c01', at: 12, text: 'Ask Claude about an Indian stock, and it pieces an answer together from the web.'},
 
   {id: 'c02a', scene: 'c02', at: 15, text: "Here's the answer, with no connection."},
-  {id: 'c02b', scene: 'c02', at: 112, text: "It isn't sure which PTC you mean, won't make a call, and gives no levels to act on."},
+  {id: 'c02b', scene: 'c02', at: 117, text: "It isn't sure which PTC you mean, won't make a call, and gives no levels to act on."},
 
   {id: 'c03a', scene: 'c03', at: 10, text: 'MCP lets Claude use tools outside the chat.', tts: 'M C P lets Claude use tools outside the chat.'},
-  {id: 'c03b', scene: 'c03', at: 136, text: 'Connect Quantcase, and it gets twelve research tools.', tts: 'Connect Quant case, and it gets twelve research tools.'},
+  {id: 'c03b', scene: 'c03', at: 136, text: 'Connect Quantcase, and it gets twelve research tools.'},
 
-  {id: 'c04a', scene: 'c04', at: 12, text: 'Setup is two steps. Add a custom connector with the Quantcase URL.', tts: 'Setup is two steps. Add a custom connector with the Quant case U R L.'},
+  {id: 'c04a', scene: 'c04', at: 12, text: 'Setup is two steps. Add a custom connector with the Quantcase URL.', tts: 'Setup is two steps. Add a custom connector with the Quantcase U R L.'},
   {id: 'c04b', scene: 'c04', at: 186, text: 'Then click Connect, and sign in once.'},
 
   {id: 'c06a', scene: 'c06', at: 15, text: 'Now ask the same question.'},
-  {id: 'c06b', scene: 'c06', at: 112, text: "Claude pulls Quantcase's brief, technicals and fundamentals on its own.", tts: "Claude pulls Quant case's brief, technicals and fundamentals on its own."},
-  {id: 'c06c', scene: 'c06', at: 285, text: 'And it answers with a call: reduce on rallies to ₹145, with the levels and scores behind it.', tts: 'And it answers with a call: reduce on rallies to one forty-five, with the levels and scores behind it.'},
-  {id: 'c06d', scene: 'c06', at: 505, text: 'And it names Quantcase as the source.', tts: 'And it names Quant case as the source.'},
+  {id: 'c06b', scene: 'c06', at: 112, text: "Claude pulls Quantcase's brief, technicals and fundamentals on its own."},
+  {id: 'c06c', scene: 'c06', at: 290, text: 'And it answers with a call: reduce on rallies to ₹145, with the levels and scores behind it.', tts: 'And it answers with a call: reduce on rallies to one forty-five, with the levels and scores behind it.'},
+  {id: 'c06d', scene: 'c06', at: 505, text: 'And it names Quantcase as the source.'},
 
   {id: 'c07a', scene: 'c07', at: 15, text: 'Same question. Same model.'},
   {id: 'c07b', scene: 'c07', at: 108, text: 'Without the connection, no call and no levels.'},
-  {id: 'c07c', scene: 'c07', at: 229, text: "With it, Quantcase's call, the levels to act on, and the source.", tts: "With it, Quant case's call, the levels to act on, and the source."},
+  {id: 'c07c', scene: 'c07', at: 232, text: "With it, Quantcase's call, the levels to act on, and the source."},
   {id: 'c07d', scene: 'c07', at: 403, text: 'The difference is the research.'},
 
   {id: 'c08a', scene: 'c08', at: 15, text: 'And it goes beyond one stock.'},
-  {id: 'c08b', scene: 'c08', at: 103, text: 'Rank industries for the quarter, four different ways.'},
-  {id: 'c08c', scene: 'c08', at: 232, text: 'Or screen for companies that clear your bar.'},
+  {id: 'c08b', scene: 'c08', at: 105, text: 'Rank industries for the quarter, four different ways.'},
+  {id: 'c08c', scene: 'c08', at: 234, text: 'Or screen for companies that clear your bar.'},
+  {id: 'c08d', scene: 'c08', at: 337, text: 'Or ask for swing trades, with entry, stop and targets.'},
 
-  {id: 'c09a', scene: 'c09', at: 15, text: "Add Quantcase to Claude today. One URL, and you're set.", tts: "Add Quant case to Claude today. One U R L, and you're set.", hideCaption: true},
+  {id: 'c09a', scene: 'c09', at: 15, text: "Add Quantcase to Claude today. One URL, and you're set.", tts: "Add Quantcase to Claude today. One U R L, and you're set.", hideCaption: true},
 ];
 
 // Audio length of each VO line in frames (generated by scripts/voiceover.mjs).

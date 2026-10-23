@@ -34,6 +34,7 @@ export const stills = {
   toggle: 'stills/toggle.png',
   f1: 'stills/f1b-0.png',
   f2: 'stills/f2b-0.png',
+  f3: 'stills/f3-0.png',
 };
 
 /** Tool names exactly as Claude lists them for the Quantcase connector. */
@@ -92,6 +93,9 @@ export const r = {
   f1Top: {x: 590, y: 254, w: 745, h: 176} as Rect, // "Industry tailwinds" + top 3
   f2Used: {x: 588, y: 157, w: 150, h: 26} as Rect,
   f2Table: {x: 590, y: 198, w: 745, h: 168} as Rect, // "Seven capital goods companies…" + PTCIL row
+  f3Question: {x: 952, y: 76, w: 382, h: 50} as Rect, // "What are some good swing trade opportunities?"
+  f3Used: {x: 588, y: 256, w: 150, h: 26} as Rect,
+  f3Table: {x: 590, y: 416, w: 745, h: 362} as Rect, // swing plans: entry / stop / targets / swing fit
 };
 
 /** Values quoted on screen, as Claude reported them from Quantcase (w2 chat, 23 Oct 2026). */

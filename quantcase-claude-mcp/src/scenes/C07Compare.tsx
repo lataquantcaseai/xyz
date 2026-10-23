@@ -21,7 +21,7 @@ export const C07Compare: React.FC<SceneProps> = ({cues}) => {
   const {fps} = useVideoConfig();
   const cue = cueOf(cues);
   const b = cue('c07b', 108);
-  const c = cue('c07c', 229);
+  const c = cue('c07c', 232);
   const pairs: Pair[] = [
     {label: 'Where it looked', left: r.woSearched, right: r.wUsed, at: b},
     {label: 'The call', left: r.woNoCall, right: r.wVerdict, at: c - 10},

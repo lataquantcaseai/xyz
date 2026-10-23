@@ -11,7 +11,7 @@ import {prog} from '../theme';
 export const C02Without: React.FC<SceneProps> = ({cues, dur}) => {
   const f = useSceneFrame();
   const cue = cueOf(cues);
-  const b = cue('c02b', 112);
+  const b = cue('c02b', 117);
   const toEnd = b + 140; // the end of the answer: "Which one did you mean?"
   const beats = [
     {rect: r.woNoCall, at: b},
