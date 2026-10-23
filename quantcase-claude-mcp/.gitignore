@@ -1,0 +1,9 @@
+node_modules
+out
+.env
+capture/raw/
+capture/.profile/
+capture/*.state.json
+capture/session.txt
+capture/.chrome/
+capture/session.txt

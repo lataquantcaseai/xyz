@@ -1,0 +1,22 @@
+// Records the Connect click on the new Quantcase connector and reports where the OAuth sign-in opens.
+import {attach, emulate, record, still, RAW} from './cdp.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+const {browser, ctx, page} = await attach();
+await emulate(page);
+await still(page, 'connect-notyet');
+const stop = await record(page, 'connect3');
+const t0 = Date.now();
+const btn = page.getByRole('button', {name: 'Connect', exact: true}).last();
+await page.waitForTimeout(2500);
+const log = [{label: 'connect', t: (Date.now() - t0) / 1000, rect: await btn.boundingBox()}];
+await page.waitForTimeout(700);
+const popup = ctx.waitForEvent('page', {timeout: 15000}).catch(() => null);
+await btn.click();
+const p = await popup;
+await page.waitForTimeout(3000);
+await stop();
+fs.writeFileSync(path.join(RAW, 'connect3.json'), JSON.stringify(log, null, 1));
+console.log(JSON.stringify({popup: p?.url() ?? null, main: page.url()}));
+if (p) await p.screenshot({path: path.join(RAW, 'oauth.png'), scale: 'css'}).catch(() => {});
+await browser.close().catch(() => {});

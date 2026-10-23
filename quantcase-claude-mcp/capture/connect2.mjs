@@ -1,0 +1,25 @@
+// Records step 2 of the connector dialog (auth detected) and clicks Add, then watches what opens.
+import {attach, emulate, record, still, RAW} from './cdp.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+const {browser, ctx, page} = await attach();
+await emulate(page);
+await still(page, 'connect-step2');
+const stop = await record(page, 'connect2');
+const t0 = Date.now();
+const dlg = page.getByRole('dialog').filter({hasText: 'Add custom connector'});
+const add = dlg.getByRole('button', {name: 'Add', exact: true});
+const log = [{label: 'detected', t: 0, rect: await dlg.getByText('Detected').boundingBox()}];
+await page.waitForTimeout(3000);
+log.push({label: 'add', t: (Date.now() - t0) / 1000, rect: await add.boundingBox()});
+await page.waitForTimeout(700);
+const popup = ctx.waitForEvent('page', {timeout: 15000}).catch(() => null);
+await add.click();
+const p = await popup;
+await page.waitForTimeout(4000);
+await stop();
+log.push({label: 'popup', url: p?.url() ?? null});
+fs.writeFileSync(path.join(RAW, 'connect2.json'), JSON.stringify(log, null, 1));
+console.log(JSON.stringify({popup: p?.url() ?? null, pages: ctx.pages().map((x) => x.url())}));
+await page.screenshot({path: path.join(RAW, 'after-add.png'), scale: 'css'});
+await browser.close().catch(() => {});
