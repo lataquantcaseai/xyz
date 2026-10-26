@@ -1,7 +1,56 @@
-/quantcase-backend-master
-/quantcase-frontend-dev-master
+# Dependencies
 node_modules/
-/quantcase-explainer/node-modules
-/capture/node-modules
+**/node_modules/
 
-/capture/node-modules
+# Environment variables & secrets
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+!.env.example
+
+# Playwright & browser session states (auth cookies, tokens)
+capture/state*.json
+capture/*.state.json
+**/state*.json
+**/*.state.json
+**/.chrome/
+**/.profile/
+**/raw/
+**/session.txt
+
+# Rendered video outputs & build artifacts
+out/
+**/out/
+dist/
+**/dist/
+build/
+**/build/
+.remotion/
+**/.remotion/
+
+# Heavy unpacked source repositories
+/quantcase-backend-master/
+/quantcase-frontend-dev-master/
+
+# Logs & cache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.turbo/
+.cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
