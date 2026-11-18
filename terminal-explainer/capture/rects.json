@@ -1,0 +1,1135 @@
+{
+  "t-inv-home": {
+    "search": {
+      "x": 706,
+      "y": 339,
+      "w": 580,
+      "h": 49
+    },
+    "hero": {
+      "x": 108,
+      "y": 189,
+      "w": 1776,
+      "h": 243
+    },
+    "strip": {
+      "x": 108,
+      "y": 85,
+      "w": 1776,
+      "h": 90
+    },
+    "privacy": [
+      {
+        "text": "Raj",
+        "x": 268,
+        "y": 19,
+        "w": 36,
+        "h": 34
+      },
+      {
+        "text": "\u20b93.22 Cr",
+        "x": 126,
+        "y": 124,
+        "w": 94,
+        "h": 30
+      }
+    ]
+  },
+  "t-inv-typing": {
+    "search": {
+      "x": 706,
+      "y": 339,
+      "w": 580,
+      "h": 49
+    },
+    "option": {
+      "x": 723,
+      "y": 500,
+      "w": 499,
+      "h": 20
+    },
+    "privacy": [
+      {
+        "text": "Raj",
+        "x": 268,
+        "y": 19,
+        "w": 36,
+        "h": 34
+      },
+      {
+        "text": "\u20b93.22 Cr",
+        "x": 126,
+        "y": 124,
+        "w": 94,
+        "h": 30
+      }
+    ]
+  },
+  "t-ptcil-overview": {
+    "tabs": {
+      "x": 96,
+      "y": 4,
+      "w": 801,
+      "h": 52
+    },
+    "verdictTab": {
+      "x": 588,
+      "y": 12,
+      "w": 78,
+      "h": 36
+    },
+    "verdict": {
+      "x": 100,
+      "y": 156,
+      "w": 928,
+      "h": 420
+    },
+    "engines": {
+      "x": 1048,
+      "y": 156,
+      "w": 844,
+      "h": 420
+    },
+    "signalState": {
+      "x": 1049,
+      "y": 438,
+      "w": 842,
+      "h": 85
+    },
+    "action": {
+      "x": 1049,
+      "y": 523,
+      "w": 842,
+      "h": 52
+    },
+    "market": {
+      "x": 100,
+      "y": 596,
+      "w": 1792,
+      "h": 128
+    }
+  },
+  "t-ptcil-m": {
+    "tabs": {
+      "x": 96,
+      "y": 4,
+      "w": 801,
+      "h": 52
+    },
+    "verdict": {
+      "x": 96,
+      "y": 128,
+      "w": 894,
+      "h": 439
+    },
+    "radar": {
+      "x": 1003,
+      "y": 129,
+      "w": 892,
+      "h": 358
+    },
+    "lensRow": {
+      "x": 1003,
+      "y": 487,
+      "w": 892,
+      "h": 79
+    }
+  },
+  "t-ptcil-o": {
+    "tabs": {
+      "x": 96,
+      "y": 4,
+      "w": 801,
+      "h": 52
+    },
+    "verdict": {
+      "x": 96,
+      "y": 128,
+      "w": 894,
+      "h": 439
+    },
+    "radar": {
+      "x": 1003,
+      "y": 129,
+      "w": 892,
+      "h": 358
+    },
+    "lensRow": {
+      "x": 1003,
+      "y": 487,
+      "w": 892,
+      "h": 79
+    }
+  },
+  "t-ptcil-d": {
+    "tabs": {
+      "x": 96,
+      "y": 4,
+      "w": 801,
+      "h": 52
+    },
+    "verdict": {
+      "x": 96,
+      "y": 128,
+      "w": 894,
+      "h": 439
+    },
+    "radar": {
+      "x": 1003,
+      "y": 129,
+      "w": 892,
+      "h": 358
+    },
+    "lensRow": {
+      "x": 1003,
+      "y": 487,
+      "w": 892,
+      "h": 79
+    }
+  },
+  "t-ptcil-d-cases": {
+    "cagr": {
+      "x": 148,
+      "y": 393,
+      "w": 561,
+      "h": 102
+    },
+    "pe": {
+      "x": 766,
+      "y": 393,
+      "w": 561,
+      "h": 102
+    },
+    "lenses": {
+      "x": 96,
+      "y": 188,
+      "w": 1277,
+      "h": 354
+    }
+  },
+  "t-ptcil-tech": {
+    "levels": {
+      "x": 734,
+      "y": 230,
+      "w": 327,
+      "h": 115
+    },
+    "levelsCard": {
+      "x": 88,
+      "y": 183,
+      "w": 1816,
+      "h": 180
+    },
+    "chart": {
+      "x": 88,
+      "y": 377,
+      "w": 1816,
+      "h": 506
+    }
+  },
+  "t-ptcil-setup": {
+    "ruleEngine": {
+      "x": 88,
+      "y": 77,
+      "w": 1222,
+      "h": 989
+    },
+    "decision": {
+      "x": 1324,
+      "y": 112,
+      "w": 580,
+      "h": 1040
+    },
+    "read": {
+      "x": 1345,
+      "y": 190,
+      "w": 538,
+      "h": 256
+    },
+    "plan": {
+      "x": 1361,
+      "y": 555,
+      "w": 506,
+      "h": 54
+    },
+    "swing": {
+      "x": 1345,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    },
+    "positional": {
+      "x": 1526,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    },
+    "investor": {
+      "x": 1708,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    }
+  },
+  "t-ptcil-setup-swing": {
+    "ruleEngine": {
+      "x": 88,
+      "y": 77,
+      "w": 1222,
+      "h": 989
+    },
+    "decision": {
+      "x": 1324,
+      "y": 112,
+      "w": 580,
+      "h": 1040
+    },
+    "read": {
+      "x": 1345,
+      "y": 190,
+      "w": 538,
+      "h": 256
+    },
+    "plan": {
+      "x": 1361,
+      "y": 555,
+      "w": 506,
+      "h": 54
+    },
+    "swing": {
+      "x": 1345,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    },
+    "positional": {
+      "x": 1526,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    },
+    "investor": {
+      "x": 1708,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    }
+  },
+  "t-ptcil-setup-positional": {
+    "ruleEngine": {
+      "x": 88,
+      "y": 77,
+      "w": 1222,
+      "h": 989
+    },
+    "decision": {
+      "x": 1324,
+      "y": 112,
+      "w": 580,
+      "h": 1040
+    },
+    "read": {
+      "x": 1345,
+      "y": 190,
+      "w": 538,
+      "h": 256
+    },
+    "plan": {
+      "x": 1361,
+      "y": 555,
+      "w": 506,
+      "h": 54
+    },
+    "swing": {
+      "x": 1345,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    },
+    "positional": {
+      "x": 1526,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    },
+    "investor": {
+      "x": 1708,
+      "y": 495,
+      "w": 175,
+      "h": 33
+    }
+  },
+  "d-diary-top": {
+    "masthead": null,
+    "book": {
+      "x": 104,
+      "y": 205,
+      "w": 1784,
+      "h": 698
+    },
+    "headline": {
+      "x": 133,
+      "y": 255,
+      "w": 620,
+      "h": 68
+    },
+    "value": {
+      "x": 105,
+      "y": 1296,
+      "w": 1238,
+      "h": 40
+    },
+    "broker": {
+      "x": 1717,
+      "y": 294,
+      "w": 142,
+      "h": 26
+    },
+    "lensTabs": {
+      "x": 1621,
+      "y": 330,
+      "w": 238,
+      "h": 26
+    },
+    "stats": {
+      "x": 133,
+      "y": 493,
+      "w": 1726,
+      "h": 75
+    },
+    "nudge": {
+      "x": 133,
+      "y": 583,
+      "w": 1726,
+      "h": 77
+    },
+    "pillars": {
+      "x": 133,
+      "y": 684,
+      "w": 1726,
+      "h": 194
+    },
+    "bar": {
+      "x": 133,
+      "y": 380,
+      "w": 1726,
+      "h": 72
+    },
+    "blocks": {
+      "HDFCBANK": {
+        "ticker": "HDFCBANK",
+        "group": "Reason intact",
+        "x": 133,
+        "y": 380,
+        "w": 33,
+        "h": 72
+      },
+      "TCS": {
+        "ticker": "TCS",
+        "group": "Reason intact",
+        "x": 168,
+        "y": 380,
+        "w": 26,
+        "h": 72
+      },
+      "GROWW": {
+        "ticker": "GROWW",
+        "group": "Reason intact",
+        "x": 197,
+        "y": 380,
+        "w": 26,
+        "h": 72
+      },
+      "CIEINDIA": {
+        "ticker": "CIEINDIA",
+        "group": "Reason intact",
+        "x": 224,
+        "y": 380,
+        "w": 25,
+        "h": 72
+      },
+      "DABUR": {
+        "ticker": "DABUR",
+        "group": "Reason intact",
+        "x": 251,
+        "y": 380,
+        "w": 24,
+        "h": 72
+      },
+      "MOTILALOFS": {
+        "ticker": "MOTILALOFS",
+        "group": "Under pressure",
+        "x": 283,
+        "y": 380,
+        "w": 61,
+        "h": 72
+      },
+      "CENTRALBK": {
+        "ticker": "CENTRALBK",
+        "group": "Under pressure",
+        "x": 347,
+        "y": 380,
+        "w": 33,
+        "h": 72
+      },
+      "ACE": {
+        "ticker": "ACE",
+        "group": "Reason broke",
+        "x": 388,
+        "y": 380,
+        "w": 72,
+        "h": 72
+      },
+      "CEATLTD": {
+        "ticker": "CEATLTD",
+        "group": "Reason broke",
+        "x": 462,
+        "y": 380,
+        "w": 42,
+        "h": 72
+      },
+      "CCAVENUE": {
+        "ticker": "CCAVENUE",
+        "group": "No entry yet",
+        "x": 512,
+        "y": 380,
+        "w": 111,
+        "h": 72
+      },
+      "HINDPETRO": {
+        "ticker": "HINDPETRO",
+        "group": "No entry yet",
+        "x": 625,
+        "y": 380,
+        "w": 83,
+        "h": 72
+      },
+      "KALYANKJIL": {
+        "ticker": "KALYANKJIL",
+        "group": "No entry yet",
+        "x": 709,
+        "y": 380,
+        "w": 57,
+        "h": 72
+      },
+      "CAPLIPOINT": {
+        "ticker": "CAPLIPOINT",
+        "group": "No entry yet",
+        "x": 769,
+        "y": 380,
+        "w": 57,
+        "h": 72
+      },
+      "VMM": {
+        "ticker": "VMM",
+        "group": "No entry yet",
+        "x": 828,
+        "y": 380,
+        "w": 47,
+        "h": 72
+      },
+      "GROWWRAIL": {
+        "ticker": "GROWWRAIL",
+        "group": "No entry yet",
+        "x": 877,
+        "y": 380,
+        "w": 46,
+        "h": 72
+      },
+      "ITC": {
+        "ticker": "ITC",
+        "group": "No entry yet",
+        "x": 925,
+        "y": 380,
+        "w": 42,
+        "h": 72
+      },
+      "EICHERMOT": {
+        "ticker": "EICHERMOT",
+        "group": "No entry yet",
+        "x": 969,
+        "y": 380,
+        "w": 40,
+        "h": 72
+      },
+      "HCLTECH": {
+        "ticker": "HCLTECH",
+        "group": "No entry yet",
+        "x": 1010,
+        "y": 380,
+        "w": 37,
+        "h": 72
+      },
+      "INFY": {
+        "ticker": "INFY",
+        "group": "No entry yet",
+        "x": 1050,
+        "y": 380,
+        "w": 37,
+        "h": 72
+      },
+      "JAMNAAUTO": {
+        "ticker": "JAMNAAUTO",
+        "group": "No entry yet",
+        "x": 1089,
+        "y": 380,
+        "w": 36,
+        "h": 72
+      },
+      "KPIGREEN": {
+        "ticker": "KPIGREEN",
+        "group": "No entry yet",
+        "x": 1127,
+        "y": 380,
+        "w": 36,
+        "h": 72
+      },
+      "BSE": {
+        "ticker": "BSE",
+        "group": "No entry yet",
+        "x": 1165,
+        "y": 380,
+        "w": 34,
+        "h": 72
+      },
+      "HUDCO": {
+        "ticker": "HUDCO",
+        "group": "No entry yet",
+        "x": 1201,
+        "y": 380,
+        "w": 33,
+        "h": 72
+      },
+      "TRITURBINE": {
+        "ticker": "TRITURBINE",
+        "group": "No entry yet",
+        "x": 1236,
+        "y": 380,
+        "w": 32,
+        "h": 72
+      },
+      "SHIPROCKET": {
+        "ticker": "SHIPROCKET",
+        "group": "No entry yet",
+        "x": 1271,
+        "y": 380,
+        "w": 32,
+        "h": 72
+      },
+      "MUTHOOTFIN": {
+        "ticker": "MUTHOOTFIN",
+        "group": "No entry yet",
+        "x": 1305,
+        "y": 380,
+        "w": 30,
+        "h": 72
+      },
+      "NUVAMA": {
+        "ticker": "NUVAMA",
+        "group": "No entry yet",
+        "x": 1337,
+        "y": 380,
+        "w": 30,
+        "h": 72
+      },
+      "RELIANCE": {
+        "ticker": "RELIANCE",
+        "group": "No entry yet",
+        "x": 1369,
+        "y": 380,
+        "w": 30,
+        "h": 72
+      },
+      "COFORGE": {
+        "ticker": "COFORGE",
+        "group": "No entry yet",
+        "x": 1401,
+        "y": 380,
+        "w": 30,
+        "h": 72
+      },
+      "M&M": {
+        "ticker": "M&M",
+        "group": "No entry yet",
+        "x": 1433,
+        "y": 380,
+        "w": 30,
+        "h": 72
+      },
+      "PERSISTENT": {
+        "ticker": "PERSISTENT",
+        "group": "No entry yet",
+        "x": 1464,
+        "y": 380,
+        "w": 28,
+        "h": 72
+      },
+      "SHAKTIPUMP": {
+        "ticker": "SHAKTIPUMP",
+        "group": "No entry yet",
+        "x": 1495,
+        "y": 380,
+        "w": 27,
+        "h": 72
+      },
+      "GOLDBEES": {
+        "ticker": "GOLDBEES",
+        "group": "No entry yet",
+        "x": 1524,
+        "y": 380,
+        "w": 27,
+        "h": 72
+      },
+      "SILVERBEES": {
+        "ticker": "SILVERBEES",
+        "group": "No entry yet",
+        "x": 1553,
+        "y": 380,
+        "w": 27,
+        "h": 72
+      },
+      "BHARTIHEXA": {
+        "ticker": "BHARTIHEXA",
+        "group": "No entry yet",
+        "x": 1582,
+        "y": 380,
+        "w": 27,
+        "h": 72
+      },
+      "POLYCAB": {
+        "ticker": "POLYCAB",
+        "group": "No entry yet",
+        "x": 1611,
+        "y": 380,
+        "w": 27,
+        "h": 72
+      },
+      "TMCV": {
+        "ticker": "TMCV",
+        "group": "No entry yet",
+        "x": 1640,
+        "y": 380,
+        "w": 27,
+        "h": 72
+      },
+      "BAJFINANCE": {
+        "ticker": "BAJFINANCE",
+        "group": "No entry yet",
+        "x": 1669,
+        "y": 380,
+        "w": 25,
+        "h": 72
+      },
+      "ANANTRAJ": {
+        "ticker": "ANANTRAJ",
+        "group": "No entry yet",
+        "x": 1696,
+        "y": 380,
+        "w": 25,
+        "h": 72
+      },
+      "ACC": {
+        "ticker": "ACC",
+        "group": "No entry yet",
+        "x": 1723,
+        "y": 380,
+        "w": 23,
+        "h": 72
+      },
+      "MARUTI": {
+        "ticker": "MARUTI",
+        "group": "No entry yet",
+        "x": 1749,
+        "y": 380,
+        "w": 23,
+        "h": 72
+      },
+      "SHARDACROP": {
+        "ticker": "SHARDACROP",
+        "group": "No entry yet",
+        "x": 1774,
+        "y": 380,
+        "w": 22,
+        "h": 72
+      },
+      "VINCOFE": {
+        "ticker": "VINCOFE",
+        "group": "No entry yet",
+        "x": 1798,
+        "y": 380,
+        "w": 15,
+        "h": 72
+      },
+      "GPTINFRA": {
+        "ticker": "GPTINFRA",
+        "group": "No entry yet",
+        "x": 1815,
+        "y": 380,
+        "w": 12,
+        "h": 72
+      },
+      "ONGC": {
+        "ticker": "ONGC",
+        "group": "No entry yet",
+        "x": 1829,
+        "y": 380,
+        "w": 10,
+        "h": 72
+      },
+      "APLAPOLLO": {
+        "ticker": "APLAPOLLO",
+        "group": "No entry yet",
+        "x": 1841,
+        "y": 380,
+        "w": 8,
+        "h": 72
+      },
+      "FINCABLES": {
+        "ticker": "FINCABLES",
+        "group": "No entry yet",
+        "x": 1851,
+        "y": 380,
+        "w": 8,
+        "h": 72
+      }
+    },
+    "privacy": [
+      {
+        "text": "\u20b93.22 Cr",
+        "x": 1724,
+        "y": 223,
+        "w": 138,
+        "h": 40
+      },
+      {
+        "text": "\u20b93.00 Cr",
+        "x": 1733,
+        "y": 264,
+        "w": 64,
+        "h": 21
+      }
+    ]
+  },
+  "d-book-cap": {
+    "stats": null,
+    "privacy": [
+      {
+        "text": "\u20b93.22 Cr",
+        "x": 1724,
+        "y": 223,
+        "w": 138,
+        "h": 40
+      },
+      {
+        "text": "\u20b93.00 Cr",
+        "x": 1733,
+        "y": 264,
+        "w": 64,
+        "h": 21
+      }
+    ]
+  },
+  "d-book-industry": {
+    "stats": null,
+    "privacy": [
+      {
+        "text": "\u20b93.22 Cr",
+        "x": 1724,
+        "y": 223,
+        "w": 138,
+        "h": 40
+      },
+      {
+        "text": "\u20b93.00 Cr",
+        "x": 1733,
+        "y": 264,
+        "w": 64,
+        "h": 21
+      }
+    ]
+  },
+  "d-holdings": {
+    "strip": {
+      "x": 104,
+      "y": 41,
+      "w": 1784,
+      "h": 221
+    },
+    "holdings": {
+      "x": 104,
+      "y": 294,
+      "w": 1240,
+      "h": 731
+    },
+    "account": {
+      "x": 104,
+      "y": 313,
+      "w": 216,
+      "h": 20
+    },
+    "composer": {
+      "x": 1368,
+      "y": 338,
+      "w": 520,
+      "h": 687
+    },
+    "read": {
+      "x": 1405,
+      "y": 550,
+      "w": 446,
+      "h": 60
+    },
+    "keepWriting": {
+      "x": 1368,
+      "y": 294,
+      "w": 520,
+      "h": 32
+    },
+    "privacy": [
+      {
+        "text": "\u20b93.22 CR",
+        "x": 101,
+        "y": 311,
+        "w": 72,
+        "h": 23
+      },
+      {
+        "text": "\u20b93 CR",
+        "x": 847,
+        "y": 978,
+        "w": 47,
+        "h": 23
+      },
+      {
+        "text": "\u20b93.22 CR",
+        "x": 1218,
+        "y": 970,
+        "w": 72,
+        "h": 23
+      }
+    ]
+  },
+  "d-composer-filled": {
+    "ticker": "FINCABLES",
+    "composer": {
+      "x": 1368,
+      "y": 338,
+      "w": 520,
+      "h": 687
+    },
+    "read": {
+      "x": 1405,
+      "y": 550,
+      "w": 446,
+      "h": 60
+    },
+    "subFactor": {
+      "x": 1424,
+      "y": 648,
+      "w": 124,
+      "h": 20
+    },
+    "thesis": {
+      "x": 1389,
+      "y": 738,
+      "w": 478,
+      "h": 96
+    },
+    "conviction": {
+      "x": 1389,
+      "y": 884,
+      "w": 478,
+      "h": 68
+    },
+    "save": {
+      "x": 1389,
+      "y": 968,
+      "w": 116,
+      "h": 36
+    },
+    "modBug": {
+      "x": 1812,
+      "y": 381,
+      "w": 62,
+      "h": 18
+    },
+    "privacy": [
+      {
+        "text": "\u20b93.22 CR",
+        "x": 101,
+        "y": 311,
+        "w": 72,
+        "h": 23
+      },
+      {
+        "text": "\u20b93 CR",
+        "x": 847,
+        "y": 978,
+        "w": 47,
+        "h": 23
+      },
+      {
+        "text": "\u20b93.22 CR",
+        "x": 1218,
+        "y": 970,
+        "w": 72,
+        "h": 23
+      }
+    ]
+  },
+  "d-drawer-broke": {
+    "ticker": "CEATLTD",
+    "sheet": {
+      "x": 1401,
+      "y": 82,
+      "w": 519,
+      "h": 998
+    },
+    "nudge": {
+      "x": 1436,
+      "y": 322,
+      "w": 449,
+      "h": 117
+    },
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "privacy": []
+  },
+  "d-drawer-pressure": {
+    "ticker": "CENTRALBK",
+    "sheet": {
+      "x": 1401,
+      "y": 82,
+      "w": 519,
+      "h": 998
+    },
+    "nudge": {
+      "x": 1436,
+      "y": 301,
+      "w": 449,
+      "h": 117
+    },
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "privacy": []
+  },
+  "d-drawer-ace": {
+    "ticker": "ACE",
+    "sheet": {
+      "x": 1401,
+      "y": 82,
+      "w": 519,
+      "h": 998
+    },
+    "nudge": {
+      "x": 1436,
+      "y": 322,
+      "w": 449,
+      "h": 117
+    },
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "privacy": []
+  },
+  "d-drawer-motilal": {
+    "ticker": "MOTILALOFS",
+    "sheet": {
+      "x": 1401,
+      "y": 82,
+      "w": 519,
+      "h": 998
+    },
+    "nudge": {
+      "x": 1436,
+      "y": 322,
+      "w": 449,
+      "h": 117
+    },
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "privacy": []
+  },
+  "t-ceatltd-overview": {
+    "verdict": {
+      "x": 100,
+      "y": 156,
+      "w": 928,
+      "h": 420
+    },
+    "engines": {
+      "x": 1048,
+      "y": 156,
+      "w": 844,
+      "h": 420
+    }
+  },
+  "t-ace-overview": {
+    "verdict": {
+      "x": 100,
+      "y": 156,
+      "w": 928,
+      "h": 420
+    },
+    "engines": {
+      "x": 1048,
+      "y": 156,
+      "w": 844,
+      "h": 420
+    }
+  },
+  "t-hdfcbank-overview": {
+    "verdict": {
+      "x": 100,
+      "y": 156,
+      "w": 928,
+      "h": 420
+    },
+    "engines": {
+      "x": 1048,
+      "y": 156,
+      "w": 844,
+      "h": 420
+    }
+  },
+  "d-composer": {
+    "privacy": [
+      {
+        "text": "\u20b93.22 CR",
+        "x": 101,
+        "y": 311,
+        "w": 72,
+        "h": 23
+      },
+      {
+        "text": "\u20b93 CR",
+        "x": 847,
+        "y": 978,
+        "w": 47,
+        "h": 23
+      },
+      {
+        "text": "\u20b93.22 CR",
+        "x": 1218,
+        "y": 970,
+        "w": 72,
+        "h": 23
+      }
+    ]
+  }
+}
