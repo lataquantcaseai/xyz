@@ -1,0 +1,1 @@
+Each analyst sees only their own clients. Every request is logged, and nothing reaches a client without approval.

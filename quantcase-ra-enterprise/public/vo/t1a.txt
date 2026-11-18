@@ -1,0 +1,1 @@
+Underneath it sits Quantcase's own research tool, the Terminal. It reads every annual report, transcript, deck and filing.
