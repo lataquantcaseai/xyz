@@ -1,1 +1,0 @@
-An integration layer makes information accessible.

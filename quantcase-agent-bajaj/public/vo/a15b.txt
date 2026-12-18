@@ -1,1 +1,0 @@
-Quantcase Enterprise sits in between as an M C P layer. Each system becomes a tool the assistant can call.

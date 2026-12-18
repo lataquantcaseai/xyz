@@ -1,1 +1,0 @@
-Each R M sees only their own clients. Access is scoped, and every request is logged.

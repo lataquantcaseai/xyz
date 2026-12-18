@@ -1,1 +1,0 @@
-That happens in the Quantcase layer, which can also mask sensitive data before it reaches the assistant.

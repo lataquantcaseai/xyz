@@ -1,1 +1,0 @@
-Then Quantcase looks inside each fund: what it holds, how those holdings score, and where two funds overlap.
