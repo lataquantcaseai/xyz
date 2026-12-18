@@ -1,9 +1,0 @@
-node_modules
-out
-.env
-capture/raw/
-capture/.chrome/
-capture/session.txt
-capture/qc-login.json
-capture/state*.json
-capture/raw/
