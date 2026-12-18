@@ -29,19 +29,33 @@ build/
 **/build/
 .remotion/
 **/.remotion/
+.next/
+**/.next/
+*.tsbuildinfo
+coverage/
+**/coverage/
 
-# Heavy unpacked source repositories
-/quantcase-backend-master/
-/quantcase-frontend-dev-master/
+# Playwright reports & test artifacts
+playwright-report/
+**/playwright-report/
+test-results/
+**/test-results/
 
-# Logs & cache
+
+# Logs, cache & temp files
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .turbo/
+**/.turbo/
 .cache/
+**/.cache/
+*.tmp
+*.temp
+.tmp/
+**/.tmp/
 
 # OS & Editor files
 .DS_Store

@@ -50,13 +50,13 @@ export const Card: React.FC<{children: React.ReactNode; style?: React.CSSPropert
   <div style={{position: 'absolute', inset: 0, background: '#fff', border: `1px solid ${colors.rule}`, borderRadius: 14, padding: '16px 20px', boxSizing: 'border-box', ...style}}>{children}</div>
 );
 
-/** Tool calls: each row appears 6 frames apart from `at`, spins for 10 frames, then resolves to a green check. */
+/** Tool calls: each row appears `step` frames apart from `at` (default 6), spins for `spin` frames (default 10), then resolves to a green check. */
 export const TOOL_SPIN = 10;
-export const ToolRows: React.FC<{tools: string[]; f: number; at: number}> = ({tools, f, at}) => (
+export const ToolRows: React.FC<{tools: string[]; f: number; at: number; step?: number; spin?: number}> = ({tools, f, at, step = 6, spin = TOOL_SPIN}) => (
   <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', rowGap: 4, columnGap: 20}}>
     {tools.map((t, i) => {
-      const o = Math.min(1, Math.max(0, (f - at - i * 6) / 6));
-      const done = Math.min(1, Math.max(0, (f - at - i * 6 - TOOL_SPIN) / 5));
+      const o = Math.min(1, Math.max(0, (f - at - i * step) / Math.min(6, step * 2)));
+      const done = Math.min(1, Math.max(0, (f - at - i * step - spin) / 5));
       return (
         <div key={t + i} style={{display: 'flex', alignItems: 'center', gap: 8, height: 20, opacity: o * (0.6 + 0.4 * done), fontFamily: fonts.mono, fontSize: 12.5, color: colors.muted, whiteSpace: 'nowrap'}}>
           {done < 1 ? (

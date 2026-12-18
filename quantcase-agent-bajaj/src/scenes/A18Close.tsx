@@ -12,15 +12,17 @@ const STRIKE = [{x: 1104, w: 150, y: 448}, {x: 973, w: 414, y: 553}];
 const REST = {x: 960, y: 700};
 
 /** A18: what it is not, then the mark, the name and the line, held to the end. */
-export const A18Close: React.FC<SceneProps> = ({cues}) => {
+export const A18Close: React.FC<SceneProps> = ({cues, variant}) => {
   const f = useSceneFrame();
   const {fps} = useVideoConfig();
   const cue = cueOf(cues);
+  // the short cut holds 62 frames after the last line: footer and light sweep come in sooner
+  const short = variant === 'short';
   // v2 speaks a different line under its own ids (v18a/v18b); v1 uses a18a/a18b
   const a = cues.v18a ?? cue('a18a', 15);
   const b = cues.v18b ?? cue('a18b', 280);
   const out = 1 - prog(f, b - 22, b - 6);
-  const foot = enter(f, fps, b + 70);
+  const foot = enter(f, fps, b + (short ? 46 : 70));
   // the gold dot waits under the line, then becomes the mark's dot
   const dotIn = prog(f, 28, 42);
   const travel = prog(f, b - 10, b + 16);
@@ -50,7 +52,7 @@ export const A18Close: React.FC<SceneProps> = ({cues}) => {
       <div style={{position: 'absolute', left: 0, right: 0, top: 700, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16, opacity: foot}}>
         <div style={{position: 'relative'}}>
           <Wordmark height={44} />
-          <LightSweep f={f} a={b + 110} b={b + 150} strength={0.7} />
+          <LightSweep f={f} a={b + (short ? 72 : 110)} b={b + (short ? 108 : 150)} strength={0.7} />
         </div>
         <div style={{fontFamily: fonts.sans, fontSize: 22, color: colors.soft}}>quantcase.ai</div>
       </div>

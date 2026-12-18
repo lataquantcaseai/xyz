@@ -1,0 +1,1 @@
+Each system becomes a tool the assistant can call, alongside Quant case's own research. With Claude, Chat G P T, or the next model.

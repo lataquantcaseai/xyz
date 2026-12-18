@@ -21,8 +21,9 @@ if (!KEY || !VOICE) throw new Error('Missing ELEVENLABS_API_KEY / ELEVENLABS_VOI
 
 // Pull LINES out of script.ts without a TS toolchain: one `{id: ...}` object per line,
 // fields (text, tts, hideCaption, cutOnly) in any order. Spoken text = tts ?? text.
-// Both films share one take per line id: v1 (script.ts) first, then v2 (script-v2.ts) lines not already listed.
-const SCRIPTS = ['src/script.ts', 'src/script-v2.ts'].filter((f) => fs.existsSync(f));
+// All films share one take per line id: v1 (script.ts) first, then v2 (script-v2.ts) and the short cut (script-short.ts)
+// lines not already listed. Every script must stay in this list: takes whose id is in none of them are deleted below.
+const SCRIPTS = ['src/script.ts', 'src/script-v2.ts', 'src/script-short.ts'].filter((f) => fs.existsSync(f));
 const field = (obj, k) => {
   const m = obj.match(new RegExp(`\\b${k}: (?:'((?:\\\\.|[^'\\\\])*)'|"((?:\\\\.|[^"\\\\])*)")`));
   return m ? (m[1] ?? m[2]).replace(/\\'/g, "'") : undefined;
@@ -42,6 +43,7 @@ fs.mkdirSync('public/vo', {recursive: true});
 const durFile = 'src/vo-durations.json';
 const durs = fs.existsSync(durFile) ? JSON.parse(fs.readFileSync(durFile, 'utf8')) : {};
 const force = process.argv.includes('--force');
+const dry = process.argv.includes('--dry'); // list the lines that would be generated, change nothing
 
 for (const [i, l] of lines.entries()) {
   const out = `public/vo/${l.id}.mp3`;
@@ -49,6 +51,7 @@ for (const [i, l] of lines.entries()) {
   // reuse the take only if it was made from exactly this spoken text
   const same = fs.existsSync(txt) && fs.readFileSync(txt, 'utf8') === l.text;
   if (!force && fs.existsSync(out) && durs[l.id] && same) continue;
+  if (dry) { console.log('would generate', l.id, '|', l.text); continue; }
   const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${VOICE}?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: {'xi-api-key': KEY, 'Content-Type': 'application/json'},
@@ -69,6 +72,7 @@ for (const [i, l] of lines.entries()) {
   durs[l.id] = Math.ceil(sec * 30);
   console.log(l.id, sec.toFixed(2) + 's', durs[l.id] + 'f');
 }
+if (dry) process.exit(0);
 // drop takes for lines no longer in the script
 const ids = new Set(lines.map((l) => l.id));
 for (const k of Object.keys(durs)) if (!ids.has(k)) delete durs[k];

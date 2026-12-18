@@ -35,9 +35,34 @@ const TILE_ME = {x: 829, y: 346, w: 122, h: 78};
 export const DiagramScene: React.FC<SceneProps> = ({cues, dur, variant}) => {
   const f = useSceneFrame();
   const c = (id: string) => cues[id] ?? 0;
-  const s12 = cues['@a16'] ?? 0;
+  // the short cut (PROMPT-short.md) runs S10–S11 on its own cues; the audit log, blocked request and tool-name ride are dropped
+  const short = variant === 'short';
+  const s12 = cues[short ? '@s11' : '@a16'] ?? 0;
+  const at = (id: string, x: number) => c(id) + Math.round(x * voFrames(id));
 
-  const t = {
+  const t = short
+    ? {
+        label: c('s10a') + 4,
+        left: [c('s10a') + 12, c('s10a') + 20, c('s10a') + 28],
+        centre: c('s10a') + 44,
+        lines: c('s10a') + 56,
+        right: c('s10a') + 66,
+        dot: [c('s10b') + 4, c('s10b') + 34, c('s10b') + 64],
+        dotPause: 4,
+        tools: c('s10b') + 30,
+        research: at('s10b', 0.4), // "Quantcase's own research"
+        researchEnd: at('s10b', 0.68) - 6,
+        models: [0.68, 0.77, 0.9].map((x) => at('s10b', x)), // Claude, ChatGPT, the next model
+        morph: c('s10a') + voFrames('s10a') + 4,
+        bound: c('s11a') + 2,
+        boundLen: 20,
+        tags: [c('s11a') + 6, at('s11a', 0.58), at('s11a', 0.9)], // "each RM", "logged", "masked"
+        rec: [at('s11a', 0.62), c('s11a') + voFrames('s11a') + 20],
+        recEnd: 99999,
+        req: -9999,
+        log: [-9999, -9999, -9999],
+      }
+    : {
     label: c('a15a') + 8,
     left: [c('a15a') + 92, c('a15a') + 150, c('a15a') + 196],
     centre: c('a15b') + 4,
@@ -53,15 +78,19 @@ export const DiagramScene: React.FC<SceneProps> = ({cues, dur, variant}) => {
     rec: [c('a16b') + 20, c('a16b') + 170],
     req: c('a16a') + 20,
     log: [c('a16a') + 16, c('a16a') + 58, c('a16a') + 122],
+    dotPause: 6,
+    researchEnd: c('a15d') - 6,
+    boundLen: 40,
+    recEnd: c('a16b') + 170 + 70,
   };
   // the request for another RM's client: out to the boundary, refused, back
   const reqOut = prog(f, t.req, t.req + 30);
   const reqBack = prog(f, t.req + 32, t.req + 56);
-  const reqO = env(f, t.req - 6, t.req + 70);
+  const reqO = short ? 0 : env(f, t.req - 6, t.req + 70);
   const reqX = 1470 - (1470 - 1214) * reqOut + 90 * reqBack;
   const refused = env(f, t.req + 30, t.req + 130);
   // G6 (v1 only): the Claude node becomes the first tile of A17's floor
-  const handoff = variant === 'v1' ? prog(f, dur - 44, dur - 14) : 0;
+  const handoff = variant === 'v1' || short ? prog(f, dur - 44, dur - 14) : 0;
   const drift = 1 + 0.018 * prog(f, 0, dur);
   const flowOff = -f * 0.7;
 
@@ -81,7 +110,7 @@ export const DiagramScene: React.FC<SceneProps> = ({cues, dur, variant}) => {
   const rightP = prog(f, t.right, t.right + 30);
   // the question travels Claude → layer → CRM, then the answer comes back
   const out = prog(f, t.dot[0], t.dot[1]);
-  const back = prog(f, t.dot[1] + 6, t.dot[2]);
+  const back = prog(f, t.dot[1] + t.dotPause, t.dot[2]);
   const path = [
     {x: RX, y: RIGHT[0].y + 42},
     {x: CX + NW, y: CY},
@@ -94,17 +123,17 @@ export const DiagramScene: React.FC<SceneProps> = ({cues, dur, variant}) => {
     return {x: path[seg].x + (path[seg + 1].x - path[seg].x) * k, y: path[seg].y + (path[seg + 1].y - path[seg].y) * k};
   };
   const dot = back > 0 ? along(1 - back) : along(out);
-  const dotOn = (out > 0 && out < 1) || (back > 0 && back < 1) || (out >= 1 && back <= 0 && f < t.dot[1] + 8);
+  const dotOn = (out > 0 && out < 1) || (back > 0 && back < 1) || (out >= 1 && back <= 0 && f < t.dot[1] + t.dotPause + 2);
 
   const morph = prog(f, t.morph - 12, t.morph);
   const in12 = f >= s12 - 6;
-  const bound = prog(f, t.bound, t.bound + 40);
+  const bound = prog(f, t.bound, t.bound + t.boundLen);
   const rec = prog(f, t.rec[0], t.rec[1]);
-  const recO = env(f, t.rec[0] - 10, t.rec[1] + 70);
+  const recO = env(f, t.rec[0] - 10, t.recEnd);
   // characters mask one by one while the record crosses the Quantcase layer
   const maskP = Math.min(1, Math.max(0, (rec - 0.36) / 0.26));
   const recText = RAW.split('').map((ch, i) => (i / RAW.length < maskP ? MASKED[i] : ch)).join('');
-  const researchLit = env(f, t.research + 10, c('a15d') - 6);
+  const researchLit = env(f, t.research + 10, t.researchEnd);
 
   return (
     <Paper>
@@ -135,7 +164,7 @@ export const DiagramScene: React.FC<SceneProps> = ({cues, dur, variant}) => {
         ))}
         <line x1={CX + NW / 2} y1={690} x2={CX + NW / 2} y2={690 - (690 - C.y - C.h) * prog(f, t.research + 10, t.research + 34)} stroke={colors.ink} strokeWidth={1.5} strokeDasharray="7 6" style={{strokeDashoffset: -flowOff}} opacity={0.4} />
         {dotOn ? <circle cx={dot.x} cy={dot.y} r={8} fill={colors.gold} /> : null}
-        {back > 0 && back < 1 ? <text x={dot.x + 14} y={dot.y - 14} fontFamily={fonts.mono} fontSize={16} fill="#9A6A36">crm.clients ✓</text> : null}
+        {back > 0 && back < 1 && !short ? <text x={dot.x + 14} y={dot.y - 14} fontFamily={fonts.mono} fontSize={16} fill="#9A6A36">crm.clients ✓</text> : null}
         {/* the CRM node pulses when the question reaches it */}
         {f > t.dot[1] - 4 && f < t.dot[1] + 26 ? <rect x={LX - 10 * prog(f, t.dot[1] - 4, t.dot[1] + 26)} y={LEFT[0].y - 10 * prog(f, t.dot[1] - 4, t.dot[1] + 26)} width={NW + 20 * prog(f, t.dot[1] - 4, t.dot[1] + 26)} height={116 + 20 * prog(f, t.dot[1] - 4, t.dot[1] + 26)} rx={18} fill="none" stroke={colors.gold} strokeWidth={2} opacity={1 - prog(f, t.dot[1] - 4, t.dot[1] + 26)} /> : null}
       </svg>
@@ -225,7 +254,7 @@ export const DiagramScene: React.FC<SceneProps> = ({cues, dur, variant}) => {
       ) : null}
 
       {/* the request log */}
-      {in12 ? (
+      {in12 && !short ? (
         <div style={{position: 'absolute', left: RX, top: 712, width: 420, fontFamily: fonts.mono, fontSize: 14.5, opacity: prog(f, t.log[0] - 10, t.log[0] + 6)}}>
           <div style={{fontFamily: fonts.sans, fontSize: 14, fontWeight: 600, letterSpacing: '0.14em', color: colors.soft, marginBottom: 8}}>REQUEST LOG</div>
           {AUDIT.map((l, i) => {

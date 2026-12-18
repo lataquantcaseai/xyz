@@ -6,7 +6,7 @@ import {voFrames} from '../script';
 import {colors, enter, fonts, prog} from '../theme';
 
 /** One clock digit that rolls from `from` to `to` (old one rises out, new one rises in). */
-const Roll: React.FC<{from: string; to: string; k: number; size: number}> = ({from, to, k, size}) =>
+export const Roll: React.FC<{from: string; to: string; k: number; size: number}> = ({from, to, k, size}) =>
   from === to ? (
     <span>{to}</span>
   ) : (
